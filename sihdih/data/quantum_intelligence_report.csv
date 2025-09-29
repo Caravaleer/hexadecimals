@@ -1,0 +1,180 @@
+source,title,authors,summary,published_date,link,type
+arXiv,"Quantum Computers and Quantum Computer Languages: Quantum Assembly
+  Language and Quantum C Language",Stephen Blaha,"We show a representation of Quantum Computers defines Quantum Turing Machines
+with associated Quantum Grammars. We then create examples of Quantum Grammars.
+Lastly we develop an algebraic approach to high level Quantum Languages using
+Quantum Assembly language and Quantum C language as examples.",2002-01-18T15:08:05Z,http://arxiv.org/abs/quant-ph/0201082v1,Publication
+arXiv,Quantum Networks for Generating Arbitrary Quantum States,"Phillip Kaye, Michele Mosca","Quantum protocols often require the generation of specific quantum states. We
+describe a quantum algorithm for generating any prescribed quantum state. For
+an important subclass of states, including pure symmetric states, this
+algorithm is efficient.",2004-07-14T14:47:27Z,http://arxiv.org/abs/quant-ph/0407102v1,Publication
+arXiv,Quantum Computational Complexity,John Watrous,"This article surveys quantum computational complexity, with a focus on three
+fundamental notions: polynomial-time quantum computations, the efficient
+verification of quantum proofs, and quantum interactive proof systems.
+Properties of quantum complexity classes based on these notions, such as BQP,
+QMA, and QIP, are presented. Other topics in quantum complexity, including
+quantum advice, space-bounded quantum computation, and bounded-depth quantum
+circuits, are also discussed.",2008-04-21T20:07:38Z,http://arxiv.org/abs/0804.3401v1,Publication
+arXiv,Geometrical perspective on quantum states and quantum computation,Zeqian Chen,"We interpret quantum computing as a geometric evolution process by
+reformulating finite quantum systems via Connes' noncommutative geometry. In
+this formulation, quantum states are represented as noncommutative connections,
+while gauge transformations on the connections play a role of unitary quantum
+operations. Thereby, a geometrical model for quantum computation is presented,
+which is equivalent to the quantum circuit model. This result shows a geometric
+way of realizing quantum computing and as such, provides an alternative
+proposal of building a quantum computer.",2013-11-20T02:23:12Z,http://arxiv.org/abs/1311.4939v1,Publication
+arXiv,Universal Quantum Algorithm,Avatar Tulsi,"Quantum amplitude amplification and quantum phase estimation are two
+fundamental quantum algorithms. All known quantum algorithms are derived from
+these two algorithms. Even the adiabatic quantum algorithms can also be
+efficiently simulated using quantum phase estimation. We present a universal
+quantum algorithm which explains these two algorithms as special cases. An
+interesting result is that we do not need quantum fourier transform to do
+quantum phase estimation.",2016-11-10T20:30:19Z,http://arxiv.org/abs/1611.03472v1,Publication
+arXiv,Quantum Grothendieck polynomials,Anatol N. Kirillov,"We study the algebraic aspects of (small) quantum equivariant $K$-theory of
+flag manifold. Lascoux-Sch\""utzenberger's type formula for quantum double and
+quantum double dual Grothendieck polynomials and the quantum Cauchy identity
+for quantum Grothendieck polynomials are obtained.",1996-10-30T15:57:00Z,http://arxiv.org/abs/q-alg/9610034v1,Publication
+arXiv,"Nonlinear Dynamics In Quantum Physics -- Quantum Chaos and Quantum
+  Instantons",H. Kröger,"We discuss the recently proposed quantum action - its interpretation, its
+motivation, its mathematical properties and its use in physics: quantum
+mechanical tunneling, quantum instantons and quantum chaos.",2003-02-21T20:20:47Z,http://arxiv.org/abs/quant-ph/0302169v1,Publication
+arXiv,Lecture Notes on Quantum Algorithms in Open Quantum Systems,Matteo Carlesso,"These lecture notes aim to provide a clear and comprehensive introduction to
+using open quantum system theory for quantum algorithms. The main arguments are
+Variational Quantum Algorithms, Quantum Error Correction, Dynamical Decoupling
+and Quantum Error Mitigation.",2024-06-17T15:00:25Z,http://arxiv.org/abs/2406.11613v1,Publication
+arXiv,Probabilistic foundations of quantum mechanics and quantum information,Andrei Khrennikov,"We discuss foundation of quantum mechanics (interpretations, superposition,
+principle of complementarity, locality, hidden variables) and quantum
+information theory.",2003-09-08T09:37:27Z,http://arxiv.org/abs/quant-ph/0309066v1,Publication
+arXiv,From quantum graphs to quantum random walks,Gregor Tanner,"We give a short overview over recent developments on quantum graphs and
+outline the connection between general quantum graphs and so-called quantum
+random walks.",2005-04-29T09:41:00Z,http://arxiv.org/abs/quant-ph/0504224v1,Publication
+arXiv,Quantum Metamaterials: Applications in quantum information science,"Solomon Uriri, Yaseera Ismail, Francesco Petruccione","Metamaterials are artificially engineered periodic structures with
+exceptional optical properties that are not found in conventional materials.
+However, this definition of metamaterials can be extended if we introduce a
+quantum degree of freedom by adding some quantum elements (e.g quantum dots,
+cold atoms, Josephson junctions, molecules). Quantum metamaterials can then be
+defined as artificially engineered nanostructures made up of quantum elements.
+Furthermore, they exhibit controllable quantum states, maintain quantum
+coherence for times much higher than the transversal time of the
+electromagnetic signal. Metamaterials have been used to realised invisibility
+cloaking, super-resolution, energy harvesting, and sensing. Most of these
+applications are performed in the classical regime. Of recent, metamaterials
+have gradually found their way into the quantum regime, particularly to quantum
+sensing and quantum information processing. The use of quantum metamaterials
+for quantum information processing is still new and rapidly growing. In quantum
+information processing, quantum metamaterials have enabled the control and
+manipulation of quantum states, single photon generation, creating quantum
+entanglement, quantum states switching, quantum search algorithm, quantum state
+engineering tasks, and many more. In this work, we briefly review the theory,
+fabrication and applications of quantum metamaterials to quantum information
+processing.",2020-06-06T02:20:48Z,http://arxiv.org/abs/2006.03757v1,Publication
+arXiv,"Probabilistic Process Algebra to Unifying Quantum and Classical
+  Computing in Closed Systems",Yong Wang,"We have unified quantum and classical computing in open quantum systems
+called qACP which is a quantum generalization of process algebra ACP. But, an
+axiomatization for quantum and classical processes with an assumption of closed
+quantum systems is still missing. For closed quantum systems, unitary operator,
+quantum measurement and quantum entanglement are three basic components for
+quantum computing. This leads to probability unavoidable. Along the solution of
+qACP to unify quantum and classical computing in open quantum systems, we unify
+quantum and classical computing with an assumption of closed systems under the
+framework of ACP-like probabilistic process algebra. This unification make it
+can be used widely in verification for quantum and classical computing mixed
+systems, such as most quantum communication protocols.",2016-10-08T08:48:09Z,http://arxiv.org/abs/1610.02500v1,Publication
+arXiv,Quantum Computation and Quantum Information,Yazhen Wang,"Quantum computation and quantum information are of great current interest in
+computer science, mathematics, physical sciences and engineering. They will
+likely lead to a new wave of technological innovations in communication,
+computation and cryptography. As the theory of quantum physics is fundamentally
+stochastic, randomness and uncertainty are deeply rooted in quantum
+computation, quantum simulation and quantum information. Consequently quantum
+algorithms are random in nature, and quantum simulation utilizes Monte Carlo
+techniques extensively. Thus statistics can play an important role in quantum
+computation and quantum simulation, which in turn offer great potential to
+revolutionize computational statistics. While only pseudo-random numbers can be
+generated by classical computers, quantum computers are able to produce genuine
+random numbers; quantum computers can exponentially or quadratically speed up
+median evaluation, Monte Carlo integration and Markov chain simulation. This
+paper gives a brief review on quantum computation, quantum simulation and
+quantum information. We introduce the basic concepts of quantum computation and
+quantum simulation and present quantum algorithms that are known to be much
+faster than the available classic algorithms. We provide a statistical
+framework for the analysis of quantum algorithms and quantum simulation.",2012-10-02T11:47:37Z,http://arxiv.org/abs/1210.0736v1,Publication
+arXiv,"Quantum Cybernetics and Complex Quantum Systems Science - A Quantum
+  Connectionist Exploration",Carlos Pedro Gonçalves,"Quantum cybernetics and its connections to complex quantum systems science is
+addressed from the perspective of complex quantum computing systems. In this
+way, the notion of an autonomous quantum computing system is introduced in
+regards to quantum artificial intelligence, and applied to quantum artificial
+neural networks, considered as autonomous quantum computing systems, which
+leads to a quantum connectionist framework within quantum cybernetics for
+complex quantum computing systems. Several examples of quantum feedforward
+neural networks are addressed in regards to Boolean functions' computation,
+multilayer quantum computation dynamics, entanglement and quantum
+complementarity. The examples provide a framework for a reflection on the role
+of quantum artificial neural networks as a general framework for addressing
+complex quantum systems that perform network-based quantum computation,
+possible consequences are drawn regarding quantum technologies, as well as
+fundamental research in complex quantum systems science and quantum biology.",2014-02-05T19:48:24Z,http://arxiv.org/abs/1402.1141v1,Publication
+arXiv,"Relation between Quantum Coherence and Quantum Entanglement in Quantum
+  Measurements","Ho-Joon Kim, Soojoon Lee","Quantum measurement is a class of quantum channels that sends quantum states
+to classical states. We set up resource theories of quantum coherence and
+quantum entanglement for quantum measurements and find relations between them.
+For this, we conceive a relative entropy type quantity to account for the
+quantum resources of quantum measurements. The quantum coherence of a quantum
+measurement can be converted into the entanglement in a bipartite quantum
+measurement through coherence-non generating transformations. Conversely, a
+quantum entanglement monotone of quantum measurements induces a quantum
+coherence monotone of quantum measurement. Our results confirm that the
+understanding on the link between quantum coherence and quantum entanglement is
+valid even for quantum measurements which do not generate any quantum resource.",2022-02-25T12:24:32Z,http://arxiv.org/abs/2202.12656v2,Publication
+arXiv,Quantum Homogeneous Spaces as Quantum Quotient Spaces,Tomasz Brzezinski,"We show that certain embeddable homogeneous spaces of a quantum group that do
+not correspond to a quantum subgroup still have the structure of quantum
+quotient spaces. We propose a construction of quantum fibre bundles on such
+spaces. The quantum plane and the general quantum two-spheres are discussed in
+detail.",1995-09-13T10:57:17Z,http://arxiv.org/abs/q-alg/9509015v1,Publication
+arXiv,Progress on Problem about Quantum Hamming Bound for Impure Quantum Codes,"Zhuo Li, Lijuan Xing","A famous open problem in the theory of quantum error-correcting codes is
+whether or not the parameters of an impure quantum code can violate the quantum
+Hamming bound for pure quantum codes. We partially solve this problem. We
+demonstrate that there exists a threshold such that an arbitrary quantum code
+must obey the quantum Hamming bound whenever . We list some values of for small
+d and binary quantum codes.",2009-07-22T09:11:28Z,http://arxiv.org/abs/0907.3802v1,Publication
+arXiv,Quantum memristors for neuromorphic quantum machine learning,Lucas Lamata,"Quantum machine learning may permit to realize more efficient machine
+learning calculations with near-term quantum devices. Among the diverse quantum
+machine learning paradigms which are currently being considered, quantum
+memristors are promising as a way of combining, in the same quantum hardware, a
+unitary evolution with the nonlinearity provided by the measurement and
+feedforward. Thus, an efficient way of deploying neuromorphic quantum computing
+for quantum machine learning may be enabled.",2024-12-25T20:21:24Z,http://arxiv.org/abs/2412.18979v1,Publication
+arXiv,"Quantum variance: a measure of quantum coherence and quantum
+  correlations for many-body systems","Irénée Frérot, Tommaso Roscilde","Quantum coherence is a fundamental common trait of quantum phenomena, from
+the interference of matter waves to quantum degeneracy of identical particles.
+Despite its importance, estimating and measuring quantum coherence in generic,
+mixed many-body quantum states remains a formidable challenge, with fundamental
+implications in areas as broad as quantum condensed matter, quantum
+information, quantum metrology and quantum biology. Here we provide a
+quantitative definition of the variance of quantum coherent fluctuations (the
+quantum variance) of any observable on generic quantum states. The quantum
+variance generalizes the concept of thermal de Broglie wavelength (for the
+position of a free quantum particle) to the space of eigenvalues of any
+observable, quantifying the degree of coherent delocalization in that space.
+The quantum variance is generically measurable and computable as the difference
+between the static fluctuations and the static susceptibility of the
+observable; despite its simplicity, it is found to provide a tight lower bound
+to most widely accepted estimators of ""quantumness"" of observables (both as a
+feature as well as a resource), such as the Wigner-Yanase skew information and
+the quantum Fisher information. When considering bipartite fluctuations in an
+extended quantum system, the quantum variance expresses genuine quantum
+correlations (of discord type) among the two parts. In the case of many-body
+systems it is found to obey an area law at finite temperature, extending
+therefore area laws of entanglement and quantum fluctuations of pure states to
+the mixed-state context. Hence the quantum variance paves the way to the
+measurement of macroscopic quantum coherence and quantum correlations in most
+complex quantum systems.",2015-09-22T19:35:11Z,http://arxiv.org/abs/1509.06741v2,Publication
+arXiv,Transforming quantum operations: quantum supermaps,"G. Chiribella, G. M. D'Ariano, P. Perinotti","We introduce the concept of quantum supermap, describing the most general
+transformation that maps an input quantum operation into an output quantum
+operation. Since quantum operations include as special cases quantum states,
+effects, and measurements, quantum supermaps describe all possible
+transformations between elementary quantum objects (quantum systems as well as
+quantum devices). After giving the axiomatic definition of supermap, we prove a
+realization theorem, which shows that any supermap can be physically
+implemented as a simple quantum circuit. Applications to quantum programming,
+cloning, discrimination, estimation, information-disturbance trade-off, and
+tomography of channels are outlined.",2008-04-01T13:59:55Z,http://arxiv.org/abs/0804.0180v2,Publication
